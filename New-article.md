@@ -1,5 +1,3 @@
-# New Article
-
 ## Backend
 ### Models:
  - Title
